@@ -1,27 +1,27 @@
 {
-  "last_run_utc": "2026-12-02T07:14:41Z",
-  "last_success_utc": "2026-12-02T07:14:41Z",
+  "last_run_utc": "2026-12-03T12:01:51Z",
+  "last_success_utc": "2026-12-03T12:01:51Z",
   "files_captured": 5,
   "files": [
     {
-      "path": "data/asmc/2026-12-02/situation.html",
-      "sha256": "453e1ac0bf93398f13f8d41cd4923dc4727a995331068aeff368eec26adbfca9"
+      "path": "data/asmc/2026-12-03/situation.html",
+      "sha256": "f50d984c9a629cac9973021ae23192c040b77cd814a2acf01c5a161fa8f843d3"
     },
     {
-      "path": "data/asmc/2026-12-02/situation.txt",
-      "sha256": "30a2bf66434657bf60ce7398656cb17d9c83f4b958dedcf7225a0abd08d3911a"
+      "path": "data/asmc/2026-12-03/situation.txt",
+      "sha256": "27a36e68f30d0974dc8131a1c67baaa9c79163f646f6154f60b526c97a7455a2"
     },
     {
-      "path": "data/asmc/2026-12-02/hotspot_counts.json",
-      "sha256": "86c85a62c5048a1c95c6d000b8eb5c32dbdf52cfa9216649e62a933dd21d0417"
+      "path": "data/asmc/2026-12-03/hotspot_counts.json",
+      "sha256": "54d7ae809f53b3eddd743094f8d9755c88e26c9ff94f2764f2c2e99cbbe0e014"
     },
     {
-      "path": "data/asmc/2026-12-02/noaa20_sumatra.jpg",
-      "sha256": "5d2ecae2182e4b607594b97515da2932e17e42a068604ef15f46549e33dba64e"
+      "path": "data/asmc/2026-12-03/noaa20_sumatra.jpg",
+      "sha256": "2d575213d7e0413b6713ee3d34acdae8eadf9952bad6e26c84655af90a2544c1"
     },
     {
-      "path": "data/asmc/2026-12-02/noaa20_kalimantan.jpg",
-      "sha256": "b0778637147701c2d86d500196d84b41e63fa5420b7c1ff72eb59e467877a003"
+      "path": "data/asmc/2026-12-03/noaa20_kalimantan.jpg",
+      "sha256": "b23a43554ecd31e84a8e6d98fa6a6dee4927d3d99a098f30fdae0648c5e091b7"
     }
   ],
   "errors": []
