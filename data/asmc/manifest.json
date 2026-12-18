@@ -1,28 +1,11 @@
 {
-  "last_run_utc": "2026-12-17T16:02:44Z",
+  "last_run_utc": "2026-12-18T15:56:41Z",
   "last_success_utc": "2026-12-17T16:02:44Z",
-  "files_captured": 5,
-  "files": [
-    {
-      "path": "data/asmc/2026-12-17/situation.html",
-      "sha256": "483fcc054bb47209d584aa2780eb1a6675c32c9e616022663b3bae1235b13992"
-    },
-    {
-      "path": "data/asmc/2026-12-17/situation.txt",
-      "sha256": "1625fd6e58efe9d079f0cbfcd3d7814da97677f01d7e91acb555b36a7eac21cd"
-    },
-    {
-      "path": "data/asmc/2026-12-17/hotspot_counts.json",
-      "sha256": "7c92e67005fea53ca1150b8c95986925426c58779d26a1ab506db7b01259984c"
-    },
-    {
-      "path": "data/asmc/2026-12-17/noaa20_sumatra.jpg",
-      "sha256": "4ba9e6f623eb3964083b189b2a0e1e58ba478897a95b93cbc84a93df8e5a3042"
-    },
-    {
-      "path": "data/asmc/2026-12-17/noaa20_kalimantan.jpg",
-      "sha256": "50fbe1bc78c33c7820a2ceef6db0d0fee200d812d19cef1f45d076cce806400b"
-    }
-  ],
-  "errors": []
+  "files_captured": 0,
+  "files": [],
+  "errors": [
+    "home page fetch failed: 403 Client Error: Forbidden for url: https://asmc.asean.org/home/",
+    "hotspot count fetch failed: 403 Client Error: Forbidden for url: https://asmc.asean.org/wp-content/themes/asmctheme/page-functions/functions-ajax-haze-daily-hotspot-count-new.php",
+    "satellite page fetch failed: 403 Client Error: Forbidden for url: https://asmc.asean.org/satellite-polar/"
+  ]
 }
